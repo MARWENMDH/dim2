@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="ji.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+   <!-- barre de navigation--> 
+    <nav 
+
+    style="text-transform: uppercase; background-color: aquamarine !important; "
+    class="navbar navbar-expand-lg bg-body-tertiary">
+  <div  
+   class="container-fluid">
+    <a  style="font-weight: bolder; font-size: 50px  !important;"  class="navbar-brand" href="#">SI SAPORI </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div  
+     class="collapse navbar-collapse" id="navbarNav">
+       <ul  class="navbar-nav">
+        <li style="margin-right: 200px !important; margin-left: 50px !important;" class="nav-item ">
+          <a class="nav-link active" aria-current="page" href="#">Acceuil</a>
+        </li>
+        <li style="margin-right: 200px !important;"   class="nav-item ">
+          <a class="nav-link" href="#">Menu</a>
+        </li>
+        <li style="margin-right: 200px !important;" class="nav-item ">
+          <a class="nav-link" href="#">apropos</a>
+        </li>
+        <li style="margin-right: 200px !important;" class="nav-item ">
+          <a class="nav-link" href="#">contact</a>
+        </li>
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+<section>
+
+<div     class="card text-bg-dark">
+  <img width="1600px" height="500px" src="plateau-poulet-roti-delicieux-festin_632498-25445.avif" class="card-img" alt="...">
+  <div  height=500px  style="display: flex !important ; align-items:center !important; justify-content: center !important;"class="card-img-overlay">
+    <h5 class="card-title" style="color: black !important; font-weight: bold !important; font-size:50px !important  " >DEGUSTEZ NOS PLATS !!</h5>
+   <button  style="color: aliceblue; border-radius: 10px; position: absolute !important">cliquez ici</button>
+   
+  </div>
+</section>
+<br>
+<br>
+<section> 
+    <h1> NOTRE MENU  : </h1>
+</section>
+<div class="card-group" >
+  <div class="card">
+    <img src="plateau-poulet-roti-delicieux-festin_632498-25445.avif" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">plat1</h5>
+      <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+    </div>
+    <div class="card-footer">
+      <small class="text-body-secondary">Last updated 3 mins ago</small>
+    </div>
+  </div>
+  <div class="card">
+    <img src="plateau-poulet-roti-delicieux-festin_632498-25445.avif" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">plat2</h5>
+      <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+    </div>
+    <div class="card-footer">
+      <small class="text-body-secondary">Last updated 3 mins ago</small>
+    </div>
+  </div>
+  <div class="card">
+    <img src="plateau-poulet-roti-delicieux-festin_632498-25445.avif" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">plat3</h5>
+      <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+    </div>
+    <div class="card-footer">
+      <small class="text-body-secondary">Last updated 3 mins ago</small>
+    </div>
+  </div>
+</div>
+</section>
+
+<!--apropos de nous-->
+
+
+<div  style="display: flex !important; justify-content: center !important; justify-items: center !important;"
+ class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="modern-fast-food-restaurant-png.webp" class="img-fluid rounded-start" alt="..." >
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title"> A PROPOS DE SI SAPORI</h5>
+        <p  id=propos class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- form-->
+ <!-- Assure-toi d’avoir Bootstrap dans ton HTML -->
+
+
+<div style="background-color: aquamarine !important;"
+ class="container mt-5">
+  <h2 class="text-center mb-4">Contactez-nous</h2>
+  
+  <form >
+    <!-- Nom -->
+    <div  class="mb-3">
+      <label for="name" class="form-label">Nom</label>
+      <input type="text" class="form-control" id="name" placeholder="Votre nom">
+    </div>
+
+    <!-- Email -->
+    <div class="mb-3">
+      <label for="email" class="form-label">Adresse email</label>
+      <input type="email" class="form-control" id="email" placeholder="Votre adresse email">
+    </div>
+
+    <!-- Message -->
+    <div class="mb-3">
+      <label for="message" class="form-label">Message</label>
+      <textarea class="form-control" id="message" rows="5" placeholder="Votre message..."></textarea>
+    </div>
+
+    <!-- Bouton d'envoi -->
+     <section style="display: flex; justify-content: end;">
+     <button    type="submit" class="btn btn-primary mt-0"  >Envoyer</button>
+     </section>
+
+     </form>
+</div>
+<hr>
+<footer
+     class="text-center mt-3">
+  <p>© 2025 Si Sapori. Tous droits réservés.</p>
+    <i class="fa-brands fa-facebook"></i>
+     <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-youtube"></i> 
+
+</footer>
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>  
+</body>
+</html>
